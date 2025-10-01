@@ -1,0 +1,10 @@
+Add $s0 $t0 $t1
+Sub $s0 $t0 $t1
+And $s0 $t0 $t1
+Or $s0 $t0 $t1
+Addi $s0 $t0 2
+lw $t0 0($s0)
+sw $t1 2($s0)
+Beq $t0 $t1 2
+Bgt $v0 $t1 1
+Jump 2
